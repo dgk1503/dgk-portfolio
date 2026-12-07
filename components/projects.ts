@@ -1,0 +1,5 @@
+export const projects = [
+  { name: 'Open Cafe', category: 'Hospitality · Web experience', image: '/projects/open-cafe.png', url: 'https://open-cafe.vercel.app/', description: 'A digital space for the everyday ritual of coffee. Warm photography, expressive typography, and a story that unfolds as you scroll.', note: 'An invitation to slow down.', z: -32 },
+  { name: 'Vault', category: 'Culture · Digital museum', image: '/projects/vault.png', url: 'https://vault-museum.vercel.app/', description: 'A digital museum of singular artifacts. Three halls form a continuous journey through the collection, with quiet typography and a considered sense of space.', note: 'A collection with room to breathe.', z: -66 },
+  { name: 'VSync', category: 'Education · Live application', image: '/projects/vsync.png', url: 'https://v-sync-minimallabs.vercel.app/', description: 'A minimal, lightweight, open-source academic companion for VIT-AP students. A live application with a dedicated website introducing the experience.', note: 'Built for the everyday.', z: -100 },
+];
